@@ -8,3 +8,7 @@
 * Tested below browsers with OATS Version: 12.5.0.2 Build 537, they are working fine.
   ****Firefox Setup 24.8.1esr.exe
   ****IE8
+
+# Oracle Test Manager
+* Browser won't be visible when running tests from OTM. In order to see browser, you need to stop agent service using "services.msc" and then execute below command from command prompt. 
+## C:\OracleATS\agentmanager\bin\AgentManagerService.exe -c C:\OracleATS\agentmanager\bin\AgentManagerService.conf
