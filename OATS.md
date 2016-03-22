@@ -16,3 +16,6 @@
 * think time will be ignored when running test from OTM. If you want think time, then you need to pass below command as command line arugment.
   
   **-delayPercentage 1**
+## Running Tests on Remote Systems
+
+* When you run a test, you can specify the workstation to run it on. Workstations are configured using the Systems Manager. To run Oracle OpenScript tests on remote systems, you must also install the Oracle Application Testing Suite Remote Agent on the remote system and configure Remote Agent Service login credentials. See the "Installing the Oracle Load Testing Remote Agent" section in the Oracle Application Testing Suite Release Notes for additional information about installing the agent and configuring the login credentials.
