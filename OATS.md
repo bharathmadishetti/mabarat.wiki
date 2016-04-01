@@ -9,6 +9,10 @@
   **Firefox Setup 24.8.1esr.exe**  
   **IE8**
 * Before recording any script in Forms Functional Test Module, you must run the Forms/EBS application at least once before attempting to record a script with OpenScript on that machine. This ensures that required JRE/Jinitiator has been installed and also verifies that forms applications can run successfully on that machine inside of Internet Explorer.
+Browser Settings - click here to see MOS note 389422.1
+
+* Accessing Oracle Forms requires Sun JRE. MOS note 389422.1 lists the minimum supported version. There is no maximum. If you do not already have Sun Java installed, you will be prompted to install when accessing Forms mode the first time. In order to allow Sun Java to be installed automatically, you should add *.infosemantics.net to the list of trusted sites for your web browser. For Internet Explorer, click Tools–>Internet Options–>Security–>Trusted Sites. Then, click on the "Sites..." button. Enter *.infosemantics.net in the "Add this Web site the the zone" field and click Add. Make sure that "Require server verification (https:) for all sites in this zone" is unchecked. Check that *.infosemantics.net is in the allow list for your popup blocking settings. The Oracle Forms mode interface needs to open several additional browser windows and if it is blocked, Oracle Forms will fail to load.
+ 
 
 # Oracle Test Manager
 * Browser won't be visible when running tests from OTM. In order to see browser, you need to stop agent service using "services.msc" and then execute below command from command prompt
