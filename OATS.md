@@ -19,6 +19,8 @@ Browser Settings - click here to see MOS note 389422.1
   To enable Java Update to automatically check for updates, select the Check for Updates Automatically check box. 
   To disable Java Update, deselect the Check for Updates Automatically check box.
 
+* Forms opening directly for a user in R12. To avoid this, set "Applications Start Page" profile option to empty.
+
 # Oracle Test Manager
 * Browser won't be visible when running tests from OTM. In order to see browser, you need to stop agent service using "services.msc" and then execute below command from command prompt
 
